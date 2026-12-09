@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17365d">
+<title>MBTI深度人格测评</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-mark">M</span><span>人格探索实验室</span></div><span class="topnote">理论设计版 · 1.0</span></header>
+<main id="app" class="shell">
+<section id="home" class="panel hero">
+  <div class="eyebrow">PERSONALITY EXPLORATION / 200 ITEMS</div>
+  <h1>MBTI深度人格测评</h1>
+  <p class="lead">通过200道系统化测评题目，探索你的认知偏好、行为模式、决策方式与人格特征。</p>
+  <div class="stats">
+    <div><b>200</b><span>道题目</span></div><div><b>10</b><span>个模块</span></div><div><b>4 + 5</b><span>人格维度体系</span></div><div><b>25–40</b><span>分钟建议用时</span></div>
+  </div>
+  <div class="intro-grid">
+    <article><h3>测评内容</h3><p>MBTI四组偏好维度：E/I、S/N、T/F、J/P；并以大五人格五个连续特质作为辅助观察。</p></article>
+    <article><h3>适用范围</h3><p>用于自我认识、人格探索和学习讨论。请依据过去6—12个月较典型的状态作答。</p></article>
+    <article><h3>数据保存</h3><p>答题进度仅保存在当前浏览器设备。本地数据不会自动上传服务器；更换设备或清除浏览器数据可能导致进度丢失。</p></article>
+  </div>
+  <div class="notice"><strong>科学性说明</strong>：本题库为理论驱动的探索性工具，尚未经过正式标准化实证验证，不属于临床诊断，也不适用于招聘、升学等高影响决策。</div>
+  <div class="actions"><button id="startBtn" class="primary">开始测评 <span>→</span></button><button id="clearHome" class="ghost hidden">清除本地进度</button><span id="resumeHint" class="muted"></span></div>
+</section>
+
+<section id="quiz" class="panel hidden">
+  <div class="quiz-head"><div><div class="eyebrow" id="moduleName">模块</div><h2 id="questionNo">第 1 / 200 题</h2></div><div class="progress-meta"><b id="answeredCount">已回答 0</b><span id="percent">0%</span></div></div>
+  <div class="progress"><div id="progressFill"></div></div>
+  <div class="question-card"><div class="q-label">请根据你长期、自然的行为倾向作答</div><h2 id="questionText"></h2></div>
+  <div id="options" class="options">
+    <button data-score="1"><b>1</b><span>非常不符合</span></button>
+    <button data-score="2"><b>2</b><span>比较不符合</span></button>
+    <button data-score="3"><b>3</b><span>不确定 / 视情况而定</span></button>
+    <button data-score="4"><b>4</b><span>比较符合</span></button>
+    <button data-score="5"><b>5</b><span>非常符合</span></button>
+  </div>
+  <div class="quiz-foot"><button id="prevBtn" class="secondary">← 上一题</button><span id="saveState" class="muted">自动保存于本设备</span><button id="nextBtn" class="primary">下一题 →</button></div>
+  <div class="module-nav"><span>模块导航</span><div id="moduleDots"></div></div>
+</section>
+
+<section id="review" class="panel hidden">
+ <div class="eyebrow">ANSWER REVIEW</div><h2>提交前检查</h2><p class="lead small">请确认所有题目均已作答。点击未完成题号可直接返回补答。</p>
+ <div class="review-stats" id="reviewStats"></div><div id="missingList" class="missing-list"></div>
+ <div class="actions"><button id="backQuiz" class="secondary">返回答题</button><button id="submitBtn" class="primary">生成测评报告</button></div>
+</section>
+
+<section id="results" class="hidden">
+ <div class="report-head"><div><div class="eyebrow">PERSONALITY PROFILE</div><h1>你的测评报告</h1><p class="muted" id="reportDate"></p></div><div class="report-actions"><button id="printBtn" class="primary">打印 / 保存为 PDF</button><button id="restartBtn" class="secondary">重新测评</button></div></div>
+ <div id="typeHero" class="panel type-hero"></div>
+ <div class="report-grid">
+  <section class="panel"><div class="section-kicker">01 / MBTI DIMENSIONS</div><h2>四维度偏好轮廓</h2><p class="muted">分数为方向转换后的平均分（1—5），不是常模百分位。</p><div id="mbtiBars"></div></section>
+  <section class="panel"><div class="section-kicker">02 / BIG FIVE</div><h2>大五人格辅助轮廓</h2><p class="muted">五个维度独立计分，不与MBTI维度直接换算。</p><div id="big5Bars"></div></section>
+ </div>
+ <section class="panel"><div class="section-kicker">03 / TYPE INTERPRETATION</div><h2>类型探索与维度解读</h2><div id="typeAnalysis"></div></section>
+ <section class="panel"><div class="section-kicker">04 / INTEGRATED PROFILE</div><h2>综合人格观察</h2><div id="integrated"></div></section>
+ <section class="panel"><div class="section-kicker">05 / DEVELOPMENT</div><h2>个人发展建议</h2><div id="development"></div></section>
+ <section class="panel notice"><strong>结果解释边界</strong><p>本测评属于理论驱动的探索性人格测评工具，尚未经过正式标准化实证验证。结果用于自我认识和人格探索，不属于临床心理诊断，也不能作为招聘、升学或其他高影响决策的唯一依据。人格表现会受情境、角色、文化和近期状态影响。</p></section>
+ <footer class="report-footer">MBTI深度人格测评 · 理论设计版 1.0</footer>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>

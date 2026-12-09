@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "module": "E/I模块1",
+    "question": "在一段较长的独处时间后，我通常会主动寻找与人交流的机会。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 2,
+    "module": "E/I模块1",
+    "question": "讨论问题时，我常常通过边说边整理思路。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 3,
+    "module": "E/I模块1",
+    "question": "参加多人活动后，我往往感到精神振奋。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 4,
+    "module": "E/I模块1",
+    "question": "遇到新任务时，我倾向于先与相关人员交换想法。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 5,
+    "module": "E/I模块1",
+    "question": "在陌生群体中，我通常愿意主动开启谈话。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 6,
+    "module": "E/I模块1",
+    "question": "我更容易在互动过程中发现自己真正的看法。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 7,
+    "module": "E/I模块1",
+    "question": "周末安排中，我通常愿意留出较多面对面社交时间。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 8,
+    "module": "E/I模块1",
+    "question": "需要做决定时，我常通过与他人讨论来澄清思路。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 9,
+    "module": "E/I模块1",
+    "question": "多人协作时，我通常会主动表达自己的进展和意见。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 10,
+    "module": "E/I模块1",
+    "question": "面对有趣的新体验，我倾向于邀请别人一起参与。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 11,
+    "module": "E/I模块1",
+    "question": "连续社交数小时后，我通常仍愿意继续参与活动。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 12,
+    "module": "E/I模块1",
+    "question": "我通常更喜欢先在心里想清楚，再开口表达。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 13,
+    "module": "E/I模块1",
+    "question": "独处一段时间通常比参加热闹活动更能让我恢复精力。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 14,
+    "module": "E/I模块1",
+    "question": "在群体讨论中，我往往先观察和倾听，再决定是否发言。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 15,
+    "module": "E/I模块1",
+    "question": "我更愿意通过书面方式整理复杂想法，而不是立即讨论。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 16,
+    "module": "E/I模块1",
+    "question": "临时增加社交活动时，我通常需要一段时间调整状态。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 17,
+    "module": "E/I模块1",
+    "question": "即使与熟人相处，我也需要保留较多独处时间。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 18,
+    "module": "E/I模块1",
+    "question": "我倾向于先独立研究问题，再向他人征求意见。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 19,
+    "module": "E/I模块1",
+    "question": "在大型聚会中，我通常更愿意与少数熟悉的人深入交谈。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 20,
+    "module": "E/I模块1",
+    "question": "我很少因为长时间独处而感到无聊。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 21,
+    "module": "E/I模块2",
+    "question": "讨论时，我经常先提出初步想法，再在交流中修正。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 22,
+    "module": "E/I模块2",
+    "question": "我通常愿意在团队活动中承担联络或协调角色。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 23,
+    "module": "E/I模块2",
+    "question": "遇到不熟悉的人，我往往能较快找到共同话题。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 24,
+    "module": "E/I模块2",
+    "question": "我会主动把个人兴趣分享给周围的人。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 25,
+    "module": "E/I模块2",
+    "question": "公开表达观点通常比长时间独自准备更能激发我的思路。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 26,
+    "module": "E/I模块2",
+    "question": "热闹且变化丰富的环境通常让我保持投入。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 27,
+    "module": "E/I模块2",
+    "question": "我通常倾向于把重要想法先留在心里酝酿。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 28,
+    "module": "E/I模块2",
+    "question": "社交活动结束后，我常希望独自安静一会儿。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 29,
+    "module": "E/I模块2",
+    "question": "我不太喜欢在尚未想清楚时被要求立即表达。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 30,
+    "module": "E/I模块2",
+    "question": "与其参加大型活动，我更愿意安排安静的一对一交流。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 31,
+    "module": "E/I模块2",
+    "question": "我通常会在团队中主动发起讨论。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 32,
+    "module": "E/I模块2",
+    "question": "面对新环境，我更倾向于先融入人群而不是独自熟悉环境。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 33,
+    "module": "E/I模块2",
+    "question": "需要集中思考时，周围有人交谈通常不会明显影响我。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 34,
+    "module": "E/I模块2",
+    "question": "我更喜欢把社交安排控制在少量、熟悉的人之间。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 35,
+    "module": "E/I模块2",
+    "question": "我常常在独处时形成完整观点，之后才愿意分享。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 36,
+    "module": "E/I模块2",
+    "question": "参加活动时，我通常愿意认识新朋友。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 37,
+    "module": "E/I模块2",
+    "question": "在团队项目中，我更愿意先独立完成自己的思考部分。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 38,
+    "module": "E/I模块2",
+    "question": "我会因长时间缺少互动而主动寻找交流。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 39,
+    "module": "E/I模块2",
+    "question": "即使有空闲时间，我也常选择安静地独自活动。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 40,
+    "module": "E/I模块2",
+    "question": "我通常能从多人交流中获得新的思考线索。",
+    "scale": "MBTI",
+    "dimension": "E/I",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 41,
+    "module": "S/N模块1",
+    "question": "学习新知识时，我更容易从具体例子和实际步骤入手。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 42,
+    "module": "S/N模块1",
+    "question": "我通常会留意说明中的数字、事实和细节。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 43,
+    "module": "S/N模块1",
+    "question": "面对一个问题，我倾向于先确认目前已知的事实。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 44,
+    "module": "S/N模块1",
+    "question": "我更信任经过反复验证、可以实际操作的方法。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 45,
+    "module": "S/N模块1",
+    "question": "阅读说明时，我希望看到清楚、具体的操作过程。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 46,
+    "module": "S/N模块1",
+    "question": "我通常能记住事情发生时的具体细节。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 47,
+    "module": "S/N模块1",
+    "question": "制定方案时，我会优先考虑现有资源和现实限制。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 48,
+    "module": "S/N模块1",
+    "question": "我喜欢把复杂任务拆解为可执行的小步骤。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 49,
+    "module": "S/N模块1",
+    "question": "解释观点时，我倾向于使用真实案例而非抽象比喻。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 50,
+    "module": "S/N模块1",
+    "question": "我通常先关注一件事当前是什么样子。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 51,
+    "module": "S/N模块1",
+    "question": "我更愿意处理有明确标准和可观察结果的任务。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 52,
+    "module": "S/N模块1",
+    "question": "面对新工具，我通常先按现有功能逐项尝试。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 53,
+    "module": "S/N模块1",
+    "question": "我常思考一个现象背后可能隐藏的规律。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 54,
+    "module": "S/N模块1",
+    "question": "比起已知事实，我更容易被尚未实现的可能性吸引。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 55,
+    "module": "S/N模块1",
+    "question": "我喜欢探索概念之间不明显的联系。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 56,
+    "module": "S/N模块1",
+    "question": "讨论计划时，我常提出几种不同的发展方向。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 57,
+    "module": "S/N模块1",
+    "question": "我倾向于先理解整体框架，再补充具体细节。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 58,
+    "module": "S/N模块1",
+    "question": "面对熟悉的方法，我仍会思考是否存在全新的做法。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 59,
+    "module": "S/N模块1",
+    "question": "我经常从一个具体问题联想到更广泛的理论问题。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 60,
+    "module": "S/N模块1",
+    "question": "我对隐喻、象征或概念性表达通常比较敏感。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 61,
+    "module": "S/N模块2",
+    "question": "学习时，我常希望知道知识背后的原理和体系。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 62,
+    "module": "S/N模块2",
+    "question": "我喜欢设想现有条件改变后可能出现的结果。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 63,
+    "module": "S/N模块2",
+    "question": "做项目时，我会主动寻找尚未被验证的思路。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 64,
+    "module": "S/N模块2",
+    "question": "我更容易注意到不同事件之间的模式或趋势。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 65,
+    "module": "S/N模块2",
+    "question": "我通常先关注一项方案未来可能带来的变化。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 66,
+    "module": "S/N模块2",
+    "question": "处理任务时，我更愿意沿用已证明有效的流程。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 67,
+    "module": "S/N模块2",
+    "question": "我会优先确认资料是否准确、完整、可核对。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 68,
+    "module": "S/N模块2",
+    "question": "我倾向于把抽象想法转化为具体操作步骤。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 69,
+    "module": "S/N模块2",
+    "question": "遇到新领域时，我通常先寻找基础事实和入门案例。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 70,
+    "module": "S/N模块2",
+    "question": "我常常在细节中发现值得进一步研究的问题。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 71,
+    "module": "S/N模块2",
+    "question": "我喜欢提出假设，再推演它们可能产生的影响。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 72,
+    "module": "S/N模块2",
+    "question": "我更关注事物之间的潜在联系，而不只是单独特征。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 73,
+    "module": "S/N模块2",
+    "question": "我愿意花时间研究暂时没有直接用途的理论。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 74,
+    "module": "S/N模块2",
+    "question": "面对复杂信息，我会先归纳主题和整体结构。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 75,
+    "module": "S/N模块2",
+    "question": "我常会设想一个问题还有哪些不同的解释。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 76,
+    "module": "S/N模块2",
+    "question": "当流程已经可行时，我通常不急于寻找替代方案。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 77,
+    "module": "S/N模块2",
+    "question": "我偏好描述清楚、边界明确的任务要求。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 78,
+    "module": "S/N模块2",
+    "question": "我常被新颖的观点或非传统解释激发兴趣。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 79,
+    "module": "S/N模块2",
+    "question": "我更愿意先看实际成果，再判断理论是否有价值。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 80,
+    "module": "S/N模块2",
+    "question": "我习惯从局部信息逐步拼出整体认识。",
+    "scale": "MBTI",
+    "dimension": "S/N",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 81,
+    "module": "T/F模块1",
+    "question": "做重要决定时，我会优先比较不同方案的逻辑和证据。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 82,
+    "module": "T/F模块1",
+    "question": "评价一项工作时，我通常先看标准是否一致。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 83,
+    "module": "T/F模块1",
+    "question": "发生分歧时，我倾向于把争议点拆开逐项分析。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 84,
+    "module": "T/F模块1",
+    "question": "即使结论不受欢迎，只要论据充分，我仍愿意提出。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 85,
+    "module": "T/F模块1",
+    "question": "分配资源时，我会优先考虑规则和客观条件。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 86,
+    "module": "T/F模块1",
+    "question": "我认为指出问题时，准确性通常比表达方式更重要。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 87,
+    "module": "T/F模块1",
+    "question": "面对复杂选择，我会努力避免个人好恶影响判断。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 88,
+    "module": "T/F模块1",
+    "question": "讨论方案时，我愿意质疑未经论证的假设。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 89,
+    "module": "T/F模块1",
+    "question": "当朋友寻求建议时，我通常先帮助其厘清问题本身。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 90,
+    "module": "T/F模块1",
+    "question": "我更容易接受基于一致标准而非个别关系的决定。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 91,
+    "module": "T/F模块1",
+    "question": "我认为维护关系有时比坚持分析上的正确更重要。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 92,
+    "module": "T/F模块1",
+    "question": "做决定时，我会认真考虑结果对相关人员的感受。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 93,
+    "module": "T/F模块1",
+    "question": "提出批评前，我通常会斟酌对方可能如何理解。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 94,
+    "module": "T/F模块1",
+    "question": "发生冲突时，我倾向于先修复关系，再讨论责任。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 95,
+    "module": "T/F模块1",
+    "question": "当规则与具体人的处境冲突时，我会考虑灵活处理。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 96,
+    "module": "T/F模块1",
+    "question": "我会把他人的价值观和个人背景纳入判断。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 97,
+    "module": "T/F模块1",
+    "question": "我更在意反馈是否能让对方保持信心和动力。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 98,
+    "module": "T/F模块1",
+    "question": "帮助别人时，我常先确认对方是否需要倾听和理解。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 99,
+    "module": "T/F模块1",
+    "question": "团队决策中，我会留意是否有人感到被忽视。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 100,
+    "module": "T/F模块1",
+    "question": "我认为公平有时需要结合每个人的实际处境理解。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 101,
+    "module": "T/F模块2",
+    "question": "面对争论，我通常更关注论证是否严密。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 102,
+    "module": "T/F模块2",
+    "question": "我会把事实、推论和个人感受区分开来。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 103,
+    "module": "T/F模块2",
+    "question": "如果必须取舍，我倾向于选择长期更合理的方案。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 104,
+    "module": "T/F模块2",
+    "question": "我愿意直接指出流程中的逻辑漏洞。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 105,
+    "module": "T/F模块2",
+    "question": "我通常根据明确标准判断任务完成质量。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 106,
+    "module": "T/F模块2",
+    "question": "我常因担心伤害他人而推迟表达不同意见。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 107,
+    "module": "T/F模块2",
+    "question": "在做选择时，个人价值观对我有重要影响。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 108,
+    "module": "T/F模块2",
+    "question": "我会考虑某项决定是否符合团队成员共同认可的价值。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 109,
+    "module": "T/F模块2",
+    "question": "面对他人的失误，我通常先了解其处境和原因。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 110,
+    "module": "T/F模块2",
+    "question": "我认为沟通是否尊重人，与内容是否正确同样重要。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 111,
+    "module": "T/F模块2",
+    "question": "我倾向于用可检验的依据支持自己的判断。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 112,
+    "module": "T/F模块2",
+    "question": "即使与熟人意见不同，我也能就事论事地讨论。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 113,
+    "module": "T/F模块2",
+    "question": "我会主动寻找决策中可能存在的偏见或逻辑跳跃。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 114,
+    "module": "T/F模块2",
+    "question": "我更愿意用温和方式表达负面评价。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 115,
+    "module": "T/F模块2",
+    "question": "当团队出现矛盾时，我会优先推动各方理解彼此立场。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 116,
+    "module": "T/F模块2",
+    "question": "我会根据事情本身的原则，而非关系亲疏作判断。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 117,
+    "module": "T/F模块2",
+    "question": "我认为有时让步能维护更重要的人际目标。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 118,
+    "module": "T/F模块2",
+    "question": "在分析问题时，我会刻意暂时搁置情绪反应。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 119,
+    "module": "T/F模块2",
+    "question": "我通常会关注决定背后的人际影响。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 120,
+    "module": "T/F模块2",
+    "question": "面对意见冲突，我更倾向于找出双方共同认可的标准。",
+    "scale": "MBTI",
+    "dimension": "T/F",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 121,
+    "module": "J/P模块1",
+    "question": "开始一项任务前，我通常会先制定大致计划。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 122,
+    "module": "J/P模块1",
+    "question": "我喜欢提前确定重要事项的时间和顺序。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 123,
+    "module": "J/P模块1",
+    "question": "面对多个待办事项，我倾向于先列出优先级。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 124,
+    "module": "J/P模块1",
+    "question": "我通常希望尽早做出决定，以便继续推进。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 125,
+    "module": "J/P模块1",
+    "question": "旅行或活动前，我会提前安排关键环节。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 126,
+    "module": "J/P模块1",
+    "question": "任务完成后，我通常会及时整理材料和收尾。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 127,
+    "module": "J/P模块1",
+    "question": "我更喜欢目标、期限和分工明确的合作方式。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 128,
+    "module": "J/P模块1",
+    "question": "如果计划发生变化，我通常需要重新安排后续步骤。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 129,
+    "module": "J/P模块1",
+    "question": "我倾向于把大任务分阶段完成，而不是临近截止日期集中处理。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 130,
+    "module": "J/P模块1",
+    "question": "面对不确定安排，我会主动寻找可以确定的部分。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 131,
+    "module": "J/P模块1",
+    "question": "我通常会在开始行动前确认自己需要哪些信息。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 132,
+    "module": "J/P模块1",
+    "question": "清晰的日程安排能让我更安心地投入活动。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 133,
+    "module": "J/P模块1",
+    "question": "我喜欢保留选择空间，不急于过早确定方案。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 134,
+    "module": "J/P模块1",
+    "question": "临近截止日期时，我有时反而更容易集中精力。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 135,
+    "module": "J/P模块1",
+    "question": "我常根据新出现的信息调整原定计划。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 136,
+    "module": "J/P模块1",
+    "question": "对我而言，探索过程有时比尽快完成更重要。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 137,
+    "module": "J/P模块1",
+    "question": "我愿意同时保留几种可能方案，直到条件更清楚。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 138,
+    "module": "J/P模块1",
+    "question": "临时改变活动安排通常不会让我明显困扰。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 139,
+    "module": "J/P模块1",
+    "question": "我更喜欢工作方式有弹性，而非每一步都预先规定。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 140,
+    "module": "J/P模块1",
+    "question": "面对开放式任务，我通常愿意边尝试边明确方向。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 141,
+    "module": "J/P模块2",
+    "question": "我倾向于在信息尚不完整时先做阶段性决定。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 142,
+    "module": "J/P模块2",
+    "question": "待办事项逐项完成会给我明显的满足感。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 143,
+    "module": "J/P模块2",
+    "question": "我通常会为重要任务设置中间检查点。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 144,
+    "module": "J/P模块2",
+    "question": "我不太喜欢把多个未完成事项长期搁置。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 145,
+    "module": "J/P模块2",
+    "question": "当任务要求明确时，我会按既定步骤稳定推进。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 146,
+    "module": "J/P模块2",
+    "question": "我更愿意根据当下兴趣决定空闲时间怎么安排。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 147,
+    "module": "J/P模块2",
+    "question": "我通常会把计划写下来，而不是只放在脑中。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 148,
+    "module": "J/P模块2",
+    "question": "即使没有外部期限，我也会为任务设定完成时间。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 149,
+    "module": "J/P模块2",
+    "question": "我常常等到有更多信息后才愿意最终定案。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 150,
+    "module": "J/P模块2",
+    "question": "我享受在执行过程中发现新的方向并改变做法。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 151,
+    "module": "J/P模块2",
+    "question": "对行程安排，我更喜欢预留较多自由活动时间。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 152,
+    "module": "J/P模块2",
+    "question": "如果任务提前完成，我通常会立即检查并收尾。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 153,
+    "module": "J/P模块2",
+    "question": "我会根据优先级安排每天的工作顺序。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 154,
+    "module": "J/P模块2",
+    "question": "多个选择同时开放时，我通常不会急于排除任何一个。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 155,
+    "module": "J/P模块2",
+    "question": "我愿意为计划外的机会临时调整原有安排。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 156,
+    "module": "J/P模块2",
+    "question": "我倾向于先开始做，再逐步完善具体计划。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 157,
+    "module": "J/P模块2",
+    "question": "重要决定一旦作出，我通常不愿反复改变。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 158,
+    "module": "J/P模块2",
+    "question": "我更容易适应没有固定流程的任务环境。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 159,
+    "module": "J/P模块2",
+    "question": "我习惯在一天结束前回顾并安排第二天的事项。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 160,
+    "module": "J/P模块2",
+    "question": "即使计划很完善，我也愿意根据新情况重新评估。",
+    "scale": "MBTI",
+    "dimension": "J/P",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 161,
+    "module": "大五人格模块1",
+    "question": "我喜欢接触与自己原有观点不同的思想。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 162,
+    "module": "大五人格模块1",
+    "question": "我会主动尝试新的表达方式或创作形式。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 163,
+    "module": "大五人格模块1",
+    "question": "抽象理论和复杂概念通常能引起我的兴趣。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 164,
+    "module": "大五人格模块1",
+    "question": "我愿意探索不熟悉的文化、艺术或知识领域。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 165,
+    "module": "大五人格模块1",
+    "question": "我通常会按承诺的时间完成重要任务。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 166,
+    "module": "大五人格模块1",
+    "question": "开始工作前，我会整理所需材料和步骤。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 167,
+    "module": "大五人格模块1",
+    "question": "即使任务枯燥，我也能持续推进到完成。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 168,
+    "module": "大五人格模块1",
+    "question": "我会定期检查自己的进度和目标。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 169,
+    "module": "大五人格模块1",
+    "question": "在社交场合，我通常表现得健谈而主动。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 170,
+    "module": "大五人格模块1",
+    "question": "我愿意参加有较多互动的集体活动。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 171,
+    "module": "大五人格模块1",
+    "question": "与人交流通常能提升我的活跃程度。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 172,
+    "module": "大五人格模块1",
+    "question": "在群体中，我通常容易表达自己的意见。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 173,
+    "module": "大五人格模块1",
+    "question": "我会认真倾听与自己意见不同的人。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 174,
+    "module": "大五人格模块1",
+    "question": "合作时，我愿意考虑他人的实际需要。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 175,
+    "module": "大五人格模块1",
+    "question": "发生误会时，我通常愿意先尝试理解对方。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 176,
+    "module": "大五人格模块1",
+    "question": "我会尽量以尊重的方式表达不同意见。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 177,
+    "module": "大五人格模块1",
+    "question": "遇到不确定的事情时，我容易感到紧张。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 178,
+    "module": "大五人格模块1",
+    "question": "受到批评后，我可能会反复回想很久。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 179,
+    "module": "大五人格模块1",
+    "question": "事情偏离预期时，我容易出现明显的情绪波动。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 180,
+    "module": "大五人格模块1",
+    "question": "面对多个压力源时，我常感到难以放松。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 181,
+    "module": "大五人格模块2",
+    "question": "我常从多个角度重新理解熟悉的问题。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 182,
+    "module": "大五人格模块2",
+    "question": "我通常更喜欢熟悉的活动，不太愿意尝试新体验。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 183,
+    "module": "大五人格模块2",
+    "question": "面对新观点，我往往倾向于立即用旧经验否定它。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 184,
+    "module": "大五人格模块2",
+    "question": "我很少对艺术、想象或抽象话题产生兴趣。",
+    "scale": "Big5",
+    "dimension": "开放性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 185,
+    "module": "大五人格模块2",
+    "question": "我做事时通常注意细节，减少可避免的疏漏。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 186,
+    "module": "大五人格模块2",
+    "question": "我经常把重要任务拖到最后才处理。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 187,
+    "module": "大五人格模块2",
+    "question": "我有时会因为缺少安排而忘记已经答应的事情。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 188,
+    "module": "大五人格模块2",
+    "question": "完成任务后，我通常不会花时间检查结果。",
+    "scale": "Big5",
+    "dimension": "尽责性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 189,
+    "module": "大五人格模块2",
+    "question": "我会主动认识新朋友并维持联系。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 190,
+    "module": "大五人格模块2",
+    "question": "我通常避免成为群体关注的中心。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 191,
+    "module": "大五人格模块2",
+    "question": "与人相处一段时间后，我往往更想独处。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 192,
+    "module": "大五人格模块2",
+    "question": "在陌生社交场合，我通常很少主动开口。",
+    "scale": "Big5",
+    "dimension": "外向性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 193,
+    "module": "大五人格模块2",
+    "question": "别人遇到困难时，我通常愿意提供力所能及的帮助。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 194,
+    "module": "大五人格模块2",
+    "question": "我常怀疑他人提出帮助的真实动机。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 195,
+    "module": "大五人格模块2",
+    "question": "意见不合时，我容易采取尖锐或对抗的表达方式。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 196,
+    "module": "大五人格模块2",
+    "question": "在合作中，我很少顾及他人的感受。",
+    "scale": "Big5",
+    "dimension": "宜人性",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 197,
+    "module": "大五人格模块2",
+    "question": "我有时会因为小问题而担心较长时间。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": 1,
+    "type": "日常/情境表述"
+  },
+  {
+    "id": 198,
+    "module": "大五人格模块2",
+    "question": "即使遇到突发状况，我通常也能较快平静下来。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 199,
+    "module": "大五人格模块2",
+    "question": "面对不顺利的结果，我通常能较快恢复情绪。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": -1,
+    "type": "反向表述"
+  },
+  {
+    "id": 200,
+    "module": "大五人格模块2",
+    "question": "日常生活中的小变化很少让我感到焦虑。",
+    "scale": "Big5",
+    "dimension": "神经质",
+    "key": -1,
+    "type": "反向表述"
+  }
+]

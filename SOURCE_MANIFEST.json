@@ -1,0 +1,22 @@
+{
+  "source_xlsx": "MBTI人格测评自动评分表.xlsx",
+  "source_manual": "MBTI人格测评评分手册.docx",
+  "question_count": 200,
+  "question_ids": [
+    1,
+    200
+  ],
+  "modules": {
+    "E/I模块1": 20,
+    "E/I模块2": 20,
+    "J/P模块1": 20,
+    "J/P模块2": 20,
+    "S/N模块1": 20,
+    "S/N模块2": 20,
+    "T/F模块1": 20,
+    "T/F模块2": 20,
+    "大五人格模块1": 20,
+    "大五人格模块2": 20
+  },
+  "question_json_sha256": "193151c268b3d8ab5ed30cdfadf118cd022d34c46cf069c9e704dc9b0813c190"
+}
